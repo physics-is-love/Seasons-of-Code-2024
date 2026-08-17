@@ -1,0 +1,39 @@
+# VSCode
+.vscode/
+
+# Distribution / build
+.dist/
+dist/
+build/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+.Python
+env/
+venv/
+.venv/
+*.egg
+
+# Environment variables
+.env
+.env.local
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Node (in case)
+node_modules/
+
+# IDE others
+.idea/
